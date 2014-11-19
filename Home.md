@@ -172,12 +172,10 @@ _Note: HEPv3 requires a HEPv3 capable Capture Server! If you are using captagent
 
 ### ![](http://i.imm.io/sEcH.png) Support
 
-If you have any questions, please check the [http://code.google.com/p/captagent/wiki/FAQ FAQ] or contact us at support@sipcapture.org.
+If you have any questions now answered here, please contact us at support@sipcapture.org.
 
-If you have an issue, please open a support [http://code.google.com/p/captagent/issues ticket].
+If you have an issue, please open an ![Issue](https://github.com/sipcapture/captagent/issues) on our tracker
 
 Please try not post general questions as comments to this page, unless related to this page and its contents. 
 
-http://i.imgur.com/L3YZZ.png
-
-*WORK IN PROGRESS, PLEASE BE PATIENT AND CHECK BACK SOON!*
+![](http://i.imgur.com/L3YZZ.png)
